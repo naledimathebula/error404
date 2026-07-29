@@ -162,15 +162,24 @@ The page has been optimized for:
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Authors
 
-**Genius Mathebula** **Kazadi Mukendi** **Tina Ayanda Fezani**
+**Genius Mathebula**
 
 Aspiring Full-Stack Developer
 
 Frontend Developer • UI Enthusiast • Founder of **Code Ape**
 
 Passionate about turning creative ideas into responsive, engaging digital experiences through clean and modern web development.
+
+**Kazadi Mukendi**
+
+An aspiring Full Stack Web Developer. Builds clean, responsive and user-friendly websites using HTML, CSS, Bootstrap, JavaScript, and Git. Enjoys solving problems, learning new tools, and creating digital experiences that are useful for real users.
+
+
+**TINA AYANDA FEZANI**
+Aspiring Front-End Developer | Skilled in HTML & CSS | Creating Clean, Responsive Designs
+
 
 ---
 
